@@ -1,0 +1,41 @@
+06E	Zzz... Zzz... Zzz...{p}{name:02}:\nOh? He's saying something in his sleep.{p}{c}S-Sela...{c}{p}Well, well! Calling out some girl's name, are we?
+06F	Forgive me, {name:02}... Falling ill like this, I've put such a burden on you...{p}This is no ordinary poison, it seems. I fear I haven't much longer...
+070	The King was suddenly taken ill after reading a letter from Zogon, the Black Dragon Emperor.{p}The letter must have been smeared with poison.{p}It's a favorite trick of the wizard of {c}{place:15}{c}.
+071	{c}{place:15}{c} is to the northwest... Over on the far side of the mountains.{p}As birds, we could be there in no time.{p}But if we left the country unguarded now, the Black Dragon Clan would attack.
+072	The King hasn't shown himself lately... I wonder what's the matter.
+073	There's a rumor that the King has fallen ill. Is it true?
+074	The King is a proud man.{p}He'd never dream of trampling on other countries just to save our own, he said.{p}And he sent the Black Dragon Clan's envoy packing.
+075	Are you running away from home again, {name:02}?{p}If anything happens to you, {name:02}, we'll save you or die trying, so off you go, and don't worry about a thing!{p}Only joking.
+076	Go through Aura Cave, west of here, and you'll come to {place:04}.{p}From {place:04}, {c}{place:15}{c} is just on the other side of a forest.
+077	Do watch out for {c}Dromi grass{c}, {name:02}.{p}To us Fae, it's deadly poison.
+078	Do watch out for {c}Dromi grass{c}, {name:02}.{p}To us Fae, it's deadly poison.
+079	{name:02}! Whatever is the matter, at this hour of the night?
+07A	I can't let you through without orders from the King.
+07B	I've received orders from the King. Please, go on through.
+07C	Guard:\nWh-What happened to you?!{p}Soldier:\nTh-They've got {name:02}!{p}Guard:\nWh-What?! You mean the wizard?{p}This is bad! We have to call out the soldiers, right away!{p}Soldier:\nB-But he's got Dromi gas!{p}One whiff of that gas robs us Fae of our strength!{p}There should be a traveling warrior in the castle right now! Let's get him to help us.{p}Then we... We can... Ngh...
+07D	Please, noble warrior, lend us your strength!{p}Our princess, {name:02}, has been captured by the wizard!{p}We can't defeat him on our own. Please, will you help us?\nYes|No{num:10}
+07E	Thank you!{p}Now, please go and join the others. They're outside, getting ready!
+07F	The wizard of {place:15} has a gas that robs the Fae of their strength.{p}On our own, we don't stand a chance!{p}Please, will you lend us your strength?\nYes|No{num:10}
+080	We'll break right through the enemy ranks and take {place:15} by storm!
+081	All right, everyone! Charge!
+082	{name:02}'s been captured?{p}I-I-Is that really true? Oh no, oh no! {name:02}!
+083	First the King, and now {name:02}... What in the world will become of our country?
+084	What is it? You look so serious... Did something happen?
+085	Faaather!
+086	{name:02} has gone to the King's side. Come, {name:00}, you should go to him, too.
+087	Why, if it isn't little {name:05}! Cute as ever, I see!
+088	Nn... Nnngh...
+089	Nnngh... Hmmm...{p}So I didn't die after all, it seems...{p}Oho! I can feel the strength surging through me!
+08A	King:\nI do believe I'm even livelier than I was before!{p}{name:02}:\nFather's well again, and I'm here, safe and sound.{p}And we owe it all to {name:00}!
+08B	I'm keeping watch, in case that wicked wizard comes.
+08C	This is Aura Cave.{p}On the far side is {place:15}, where the wizard lives.
+08D	{name:02}!
+08E	We've heard the whole story, {name:02}. I don't suppose there's any use trying to stop you.{p}But it's too dangerous for you to go alone, {name:02}!
+08F	Please, let us go with you.{p}We're not budging from this spot until you say yes!\nYes|No{num:12}
+090	Thank you!{p}The soldiers joined the party!
+091	It's far too dangerous for you on your own, {name:02}.{p}Please, let us go with you.{p}We're not budging from this spot until you say yes!\nYes|No{num:12}
+092	This here's {c}{place:04}{c}.{p}West of the village, there's {c}{place:15}{c}.{p}And off to the northwest, there's the {c}{place:0A}{c}.
+093	There's a whole mess of creepy monsters in {place:15}. Scares me something awful.
+094	The girls in the village have all up and gone off someplace.{p}Maybe they got sick of the country and left...
+095	Dead folks coming back to life, girls disappearing...{p}It's been nothing but strange goings-on around here lately.
+096	A whole lot of folks in the village took sick and died a while back.{p}Right about then, the wizard from {place:15} came and scattered some strange medicine all over.{p}And wouldn't you know it, all the dead folks we'd buried came back to life! Like to scared the pants off us!

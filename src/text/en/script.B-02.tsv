@@ -1,0 +1,40 @@
+233	Eek! Thief! Somebody, help!
+234	Don't try anything! You're under arrest!
+235	My son went out to the forest to cut some wood, and he hasn't come home.
+236	What?! The faeries have put a spell on my son?!{p}Oh, no... Please, you must save him!
+237	Rozota:\n...{p}Yes, that's how I was, wasn't I...{p}Somewhere along the way, I lost the will to do things for myself...{p}Thank you, Alina. I was wrong.{p}Alina:\nI knew you'd understand. I never doubted it.{p}After all, you were always the one saying, "What kind of man can't protect the ones he loves?!"{p}...{p}Alina:\n...I'm so happy I got to see you again. Goodbye, my darling...{p}I love you!
+238	My, my, that was lovely! Thank you. That's how I stay so young!{p}{who} got 20000 zenny!{sound:17}{p}...Don't you go wasting it, now.
+239	This barrier can be broken by none but one of the hero's blood.{p}...Or so I'd like to say, but the truth is, the {c}{item:43}{c} was stolen a long time ago.{p}Yes, well. Most embarrassing.{p}But let us put that aside... Now, face my trial!
+23A	Hey, hey, what's going on here?
+23B	Aha...{p}Now that's a criminal's face if I ever saw one. You'd better come along with me.
+23C	You came here to steal our country's treasures, didn't you?{p}Well, you can cool your heels in there for a while.
+23D	Hey! Aren't you the ones from before?!
+23E	Breaking out of jail! You're rotten to the core!
+23F	This isn't the same lock as last time. You're not getting away from me again!
+240	The real enemy is the Black Dragon Clan!{p}Even people from the {place:0C} are friends of ours, as long as they don't commit any crimes.
+241	Snore... Snore... Snore... Snoooore-wheeeeze...
+242	Mm... Mmmgh... Huh?{p}What's this? You guys got yourselves caught?
+243	What a bunch of dopes...{p}If you want to bust out, I could give you a hand. What do you say?\nYes|No{num:22}
+244	Oh, all right. I'll open it for you...
+245	Oh yeah? Suit yourselves, then.
+246	Hey, hey, what's all this? A guy can't even get a decent nap around here.
+247	There's no town as dark and dirty and filthy and poor as the {c}{place:0C}{c}!{p}It makes my skin crawl. Ugh, no, no, no!
+248	Don't go wearing yourself out, now.
+249	You get tired, you come on back.
+24A	Have you come to take the {item:43}?{p}...{p}I'm sorry. No, of course you haven't...{p}Not with eyes as clear as yours.{p}My father wants to hand the {c}{item:43}{c} over to the Black Dragons.{p}I was against it, so I shut myself up in here...{p}If only Father would think again...{p}Ever since my mother passed away, he's just grown more and more stubborn...{p}Mother would surely be able to talk him out of it, if only she were here...
+24B	I'm so glad Father changed his mind...{p}But the Black Dragons won't just sit back and let this happen, will they...{p}They'll be coming for the key any time now.{p}Please, drive the Black Dragons away! I beg of you!\nYes|No{num:23}
+24C	Please, drive the Black Dragons away! I beg of you!\nYes|No{num:23}
+24D	Thank you!{p}The {item:43} is at the top of this tower. I'm trusting all of you with it.
+24E	{who} took hold of the glittering {c}{item:43}{c} and tucked it away in the bag.
+24F	If only Father would think again...{p}Ever since my mother passed away, he's just grown more and more stubborn...{p}Mother would surely be able to talk him out of it, if only she were here...
+250	This ship belongs to Rozota, the richest man in town.
+251	Rozota's told me all about it. I'd like to set sail this very minute, but...{p}You see those Black Dragons over there? We'd be fools to put to sea now.
+252	Hey, you! What are you sneaking around for?{p}...Hm? What's that you've got there?{p}That's the {c}{item:43}{c}! How'd you get your hands on a thing like that?{p}Come on, give it here!!
+253	I get it. That snake Rozota hired you! He's double-crossed us!{p}We'll show you what happens to people who make us mad!
+254	We'll let you go for today. You'd better think it over good and hard before we come back!
+255	Captain:\nThat blasted cannon fire! Just look what it did to my ship.{p}What are we to do now?
+256	Yikes!{p}Those guys sure don't hold back...{p}So how about it, friend? Wouldn't you like to give 'em a nasty shock?{p}They've got a secret base up on the north cape, see, and it's a cinch to get in the back way!
+257	Aye! Get that boulder at the back of the northern cave out of the way, and you can take the cape by surprise!{p}If you manage to capture their ship, come back and fetch me...{p}Leave the sailing to me!
+258	And that's where I come in!{p}I've got a bomb here that'll blow that boulder sky-high. How about swapping me a {item:5D} for it?
+259	Hey, now, isn't that a {item:5D}?{p}What do you say, want to swap it for my bomb?\nYes|No{num:24}
+25A	{who} got the bomb!{sound:17}

@@ -1,0 +1,48 @@
+2CC	{name:05}:\nHey, old man! Let's give 'em a taste of their own medicine!
+2CD	Captain:\nNo good! There are too many of them. All we can do is run!
+2CE	{name:02}:\nWe can't! If we run away, what's going to happen to the {place:0B}?!
+2CF	General:\nSo you're the ones who got my big brother.{p}Hand over the key like good little boys and girls, and I'll make it quick for you.
+2D0	Manillo:\nI had a look round this ship earlier, and she's packed with gunpowder!{p}What do you say we light it and blow the whole ship to kingdom come?
+2D1	{name:02}:\nBut then we'd die, too!
+2D2	Manillo:\nNo problem! I'll whisk you all off to someplace safe before she blows.{p}And you can pay me later! Folks have to help each other out at a time like this!
+2D3	...But there was nothing inside.
+2D4	General:\nWh-What?! Stop that, you idiots!{p}Grrr! All hands, charge! Stop them, whatever it takes!
+2D5	Manillo:\nOver here, {who}!
+2D6	General:\nAre those lunatics serious?{p}Get them! And this time, finish them off!!
+2D7	Manillo:\nThe gunpowder's stored right below us! Hurry!
+2D8	General:\nCaught up with you at last...{p}Now you'll have me to deal with.
+2D9	General:\nB-Blast you... I've got nothing left to lose now...{p}I'm not dying alone!{p}Raaaaah!
+2DA	Manillo:\nWhoa! The powder's caught fire!{p}Everybody up on deck, quick!
+2DB	{name:05}:\nAaah! Don't leave me behind!!
+2DC	{name:02}:\nWe have to get out of here!
+2DD	Manillo:\nAll right, everybody grab on to me!{p}Here we gooo!
+2DE	Manillo:\nSorry about this... {name:00}...
+2DF	{name:00}:\nHuh?
+2E0	Manillo:\nI never thought it'd be such a whopper of an explosion...
+2E1	{name:05}:\n... ... Wait, what?
+2E2	Manillo:\nI'm so sorryyy! If you don't make it, no hard feelings, okaaay?{p}Everyone:\nWhaaa... aaa... aaat?!
+2E3	Manillo:\n{name:00}! {name:00}! Snap out of it!{p}Oh, thank goodness... I thought you were a goner...
+2E4	Manillo:\nThe gunpowder's stored right below us. Go and light it, quick!{p}By the way, I've got some medicine here. Can I interest you?{p}Today only, it's yours for a mere 500 zenny!\nYes|No{num:2D}
+2E5	Manillo:\nThank you kindly!
+2E6	Now go get 'em!{p}And don't worry if they beat you. I'll just come and save you again!
+2E7	What, you're broke?{p}Oh, fine. I'll put it on your tab.{p}Now hurry up and beat those guys, so you can pay me back!
+2E8	Aw, you don't want any?
+2E9	I got such a fright, my legs have gone out from under me...{p}Once I can stand up, I'll get away on my own. Don't you worry about me.
+2EA	{name:02}:\nW-Water... The water's...{p}What do I do? I can't swim!
+2EB	{name:01}:\nThere may be a way out somewhere. Let's stay calm and look for it.
+2EC	Dunk:\nWhat kind of amateurs get caught in a simple little trap like this?
+2ED	{name:02}:\nDunk? You're Dunk?!{p}I almost drowned in this place, and all because I was looking for you!{p}Ooh! Who thinks up a nasty trap like that?!
+2EE	Dunk:\nWh-Whoa, hold on. That vault? I'm not so sure I'm up to that one yet...{p}The master thief's {item:46} is at the back of this tomb.{p}If I just had that, there wouldn't be a vault I couldn't open...
+2EF	{name:02}:\nThen we'll help you out. So hurry up and find it already!
+2F0	Dunk:\nWell, aren't you Miss High and Mighty.
+2F1	{name:01}:\nI would ask it of you, too.
+2F2	Dunk:\n...{p}Okay, okay. Come this way.
+2F3	If there's a locked door, let me take the lead.{p}I'll have it open in no time.{p}Dunk joined the party!
+2F4	Something is written on the bottom of the coffin...{p}...You have done well to make it this far.{p}The truth is, this whole tomb is one gigantic {item:46}.{p}By slipping through its traps, you have surely honed your skills to a fine edge.{p}You are already a full-fledged thief!{p}{name:05} gained confidence!{sound:17}
+2F5	{name:05}:\nYahooo! Now I'm the greatest thief in the whole world!
+2F6	Are you a hero?{p}...If you are indeed the hero of legend, I shall bestow my treasure upon you.{p}Climb the tower, and withstand the trial of the spirits.{p}Then I shall acknowledge you as the hero.
+2F7	You have triumphed over the spirits!{p}You are the very hero I have been waiting for. Come, take the treasure with you.
+2F8	The {item:45} calls up the souls of the dead...{p}When you find yourself in need of their help, use it.
+2F9	{name:01}:\nSomeone has been locked inside the Great Vault in the {place:0B}...{p}Could you open it for us?
+2FA	Well done, {name:00}!{p}I shall entrust the {c}key{c} to you. Oh, and one more thing...{p}This key has another half, the {c}{item:43}{c}. Get that back for me, too, would you?{p}Thanks, and good luck!
+2FB	{name:02}:\nThis is no time to be patting yourself on the back!{p}We have to get to the {c}{place:0B}{c}, and fast!

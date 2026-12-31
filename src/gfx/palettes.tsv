@@ -1,0 +1,18 @@
+start	end	how	value	what
+0x19f160	0x1a5b80	snes	0x78000	the game's palette bank, in the SNES order: maps, battle backgrounds, characters, enemies, spells, text
+0x1a8c94	0x1a9bda	snes	0xa71d	colour cycling: water, fire, lava, lights (the colours sit between pointers and counts, which are equal on both)
+0x14e908	0x14ea88	curve		twelve portraits (GBA only)
+0x2b6e08	0x2b6e28	curve		item and skill icons in battle (GBA only)
+0x2b7328	0x2b7368	curve		enemy HP bar (GBA only)
+0x2b7548	0x2b7568	curve		battle numbers (GBA only)
+0x14f51e	0x14f522	curve		highlight in battle (GBA only)
+0x149ff0	0x14a010	curve		item icons in the field menu (GBA only)
+0x14ef3e	0x14ef52	set	739c 5ab5 0000 2ce4 28c3 24a3 20a2 1c82 1882 1461	battle windows: text, light grey, shadow, seven steps of navy sheen round 1882
+0x14ef52	0x14ef5c	set	739c 5ab5 41ce 3129 1ca5	battle window frame: the silver of the SNES frame
+0x14ef7e	0x14ef9c	fill	3def	battle windows: greyed-out words
+0x05928c	0x05928e	set	1882	dialogue window fill, set by code
+0x05b5dc	0x05b5de	set	1882	dialogue window fill, set by code
+0x067a98	0x067a9a	set	1882	dialogue window fill, set by code
+0x149f58	0x149f5e	set	739c 5ab5 1882	field menu: frame, frame shade, background
+0x149fb2	0x149ff0	navy		field menu: dragon crest and pattern
+0x14a01c	0x14a01e	set	50ea	field menu highlight: a violet near the one in battle

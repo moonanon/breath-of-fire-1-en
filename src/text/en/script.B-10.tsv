@@ -1,0 +1,43 @@
+3B6	General:\nYou've done well to get this far. My compliments.{p}It's a pity, after you've come all this way, but I am a busy man.{p}I have no time to play with you.
+3B7	Henchman:\nLord Zogon entrusted this castle to us, and look what you've done to it!{p}On behalf of His Excellency the General, we'll put you to the sword!
+3B8	Henchman:\nY-You'll pay for this...{p}B-But you're already too late...{p}The General will be setting sail right about now...{p}{place:16} is finished...{p}Urrrgh...
+3B9	{name:03}'s Wife:\nDarling, you came for me...{p}But that weapon... They've already loaded it onto a ship.{p}You have to destroy it! You might still make it in time! Hurry!
+3BA	{name:04}:\nThanks a million, Boss!{p}All right, let's gooo! We're gonna smash the Black Dragons' secret weapon to bits!
+3BB	Thank you for saving us.
+3BC	Hurting others, and being hurt ourselves...{p}War is such a sad thing, isn't it...
+3BD	Hurting others, and being hurt ourselves...{p}War is such a sad thing, isn't it...
+3BE	Hurting others, and being hurt ourselves...{p}War is such a sad thing, isn't it...
+3BF	Hurting others, and being hurt ourselves...{p}War is such a sad thing, isn't it...
+3C0	General:\nWhat? You beat my men?{p}Not bad, for small fry.{p}First I'll wipe {place:16} off the face of the earth. Then I'll take my time and deal with you.{p}So you've got something to look forward to!
+3C1	{name:03}'s Wife:\nOh, no, we were too late...{p}Their secret weapon is an underwater bomb. The trade city's in danger!
+3C2	{name:04}:\nIt's fine! It's fine!{p}We've still got an ace up our sleeve!{p}Let's get back to the trade city, quick. If I'm right, the Boss is holding it.
+3C3	{name:03}'s Wife:\nDarling... Do your best.{p}Help them bring back peace...{p}For the sake of our child!
+3C4	{name:03}:\nOur what?
+3C5	{name:03}'s Wife:\nI'm three months along...{p}{name:03}:\nYou are? All right, then! I'm going to give it all I've got...{p}By the time our baby's born, we'll have a world at peace!
+3C6	{name:05}:\nThen let's hurry up and get going!
+3C9	There's not a thing wrong with my cockatrice strategy!{p}You've just got to use your head! And their {c}eggs{c}!
+3CA	Collecting weapons is my hobby, but I've never once laid eyes on a {c}{weapon:5D}{c}.{p}Rumor has it the legendary master thief used to own one...
+3CB	Well, I never! Isn't that a {weapon:5D}?!
+3CC	...What a pity.{p}A {weapon:5D} is a delicate thing. They break if you so much as look at them...{p}There might be a craftsman in {place:10} who could fix it.
+3CE	You'll never take the castle up ahead on your own...{p}What you need is to get some help from somebody.
+3CF	Ohhh! Ohhhhhh!! There's no mistaking it! This is the legendary {c}{weapon:5D}{c}!!{p}...{p}...{p}...{p}...Groovy...{p}...{p}Ahh, now that was a sight for sore eyes. Thank you!{p}There's nothing like a good weapon... It's what a man's dreams are made of!{p}But remember... A true warrior mustn't rely on that alone.{p}Use your head, and you can make a weapon out of anything!
+3D0	Wh-Wh-What?! The Soul Arms, the weapon that takes its shape from its owner's soul, fell right out of the sky!
+3D1	Wh-Wh-What?! The Soul Cloth, the armor that takes its shape from its owner's soul, fell right out of the sky!
+3D2	Wh-Wh-What?! The Soul Shield, the shield that takes its shape from its owner's soul, fell right out of the sky!
+3D3	Wh-Wh-What?! The Soul Helm, the helmet that takes its shape from its owner's soul, fell right out of the sky!
+3D4	Take the {c}cockatrice{c}, for instance...{p}You know what that is? It's a gentle enough creature, as a rule...{p}But! Steal its {c}eggs{c}, {c}lead it on{c} just so, and your enemies are in for a world of terror!{p}Well, give it a try if you get the chance.{p}...Baaa?
+3D5	The trick to handling wild beasts is to take it slow and stay calm.
+3D6	This is the crater of the undersea volcano.{p}The lava is seething and bubbling. It's scorching hot!
+3D7	{who} sank the {c}{item:58}{c} in the crater of the undersea volcano.
+3D8	Soldier:\nThat was easier than I expected.
+3D9	Soldier:\nYeah. The Iron Ogres can have all the brute strength they like.{p}Once we've got hostages, they can't lift a finger.
+3DA	Soldier:\nHm?! Who are you?!
+3DB	{name:04}:\nWell, now, you look like you've got your hands full.{p}Could I interest you in some rope? To tie up that fellow there, for instance?
+3DC	Soldier:\nWe don't need anything of the kind! Get lost!
+3DD	You just don't quit, do you?! I said get lost!
+3DE	Boss:\n{name:07}, how about walloping 'em with some great big magic?{p}{name:07}:\nNo problem! You just leave it to me!{p}Gahahaha!
+3DF	Boss:\n{name:04}, see that you do it right! Pull this off, and you're back in the guild!{p}{name:04}:\nYou got it! We're going in with a BOOM!
+3E0	{name:03}:\nOn the honor of the Iron Ogres, I won't let them use that weapon.{p}Whatever it takes, I'm going to stop them!
+3E1	Man:\nI'll change my shape now, so please, climb on my back.
+3E2	Boss:\nMy, my! That was quite an explosion!{p}If it had gone off next to {place:16}, we'd have been in a fine mess!{p}And it's all thanks to you, truly. Thank you, thank you!
+3E3	Boss:\nH-Hey, {name:04}! Where do you think you're going?

@@ -1,0 +1,16 @@
+# ROMs, savestates and build output (never published)
+*.sfc
+*.smc
+*.gba
+*.srm
+*.mss
+roms/
+build/
+dist/
+__pycache__/
+.venv/
+.show-your-work/
+
+# Generated or working files: git does NOT back these up. Copy them before checking out old commits.
+src/text/*.json
+reference/

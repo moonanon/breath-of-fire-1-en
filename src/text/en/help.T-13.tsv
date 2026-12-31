@@ -1,0 +1,84 @@
+000	Restores 50 HP.
+001	Raises Defense for a while.
+002	Lowers an enemy's Agility.
+003	Raises Luck for a while.
+004	Raises Attack for a while.
+005	Restores 100 HP.
+006	Stops an enemy from moving.
+007	Raises Agility for a while.
+008	One enemy. An angel's beckoning.
+009	Restores 250 HP.
+00A	Revives a fallen ally.
+00B	Cures every ailment.
+00C	Weakens the damage done by magic.
+00D	Fully restores HP.
+00E	One enemy. An angel's baptism.
+00F	Raises the whole party's Defense.
+010	Seals off magic for a while.
+011	Nullifies magic once.
+012	Revives a fallen ally with full HP.
+035	Revives a fallen ally with full HP.
+013	Restores 250 HP to the whole party.
+014	Reflects magic once.
+015	All enemies. An angel's grand baptism.
+043	All enemies. An angel's grand baptism.
+016	One enemy. A pellet of flame.
+017	One enemy. An arrow of lightning.
+018	One enemy. A pellet of ice.
+019	All enemies. A stirring of the earth.
+01A	Stops time for the enemy.
+01B	Drains HP from an enemy.
+01C	One enemy. The Grim Reaper's baptism.
+01D	One enemy. A pillar of flame.
+01E	One enemy. A fierce arrow of lightning.
+01F	One enemy. An arrow of ice.
+020	All enemies. A shaking of the earth.
+021	One enemy. A roaring blaze.
+022	All enemies. A wild dance of lightning.
+023	All enemies. A freezing snowstorm.
+024	All enemies. A rumbling of the earth.
+025	All enemies. A hammer of lightning.
+026	All enemies. A wild dance of ice arrows.
+027	All enemies. Flames that race all around.
+028	One enemy. A freezing whirlwind.
+029	One enemy. A wall of flame.
+02A	One enemy. A great pillar of lightning.
+02B	Drains AP from an enemy.
+02C	Blast. For use in battle.
+02D	All enemies. A storm of meteors.
+02E	Curse. For use in battle.
+02F	Poison. For use in battle.
+030	Zombie. For use in battle.
+031	Silence. For use in battle.
+032	Paralysis. For use in battle.
+033	Magic MAX. For use in battle.
+034	Heal? Restores 40 HP.
+036	For use in battle underwater.
+037	For use in battle underwater.
+038	For use in battle underwater.
+039	For use in battle underwater.
+03A	Meteor 2. For use in battle.
+03B	Snowstorm. For use in battle.
+03C	Shock 5. For use in battle.
+03D	Freeze 1. For use in battle.
+03E	Fire 1. For use in battle.
+03F	Shock 1. For use in battle.
+040	Freeze 4. For use in battle.
+041	Fire 5. For use in battle.
+042	Shock 4. For use in battle.
+044	Meteor. For use in battle.
+045	Shock 4? For use in battle.
+046	One enemy. The air explodes.
+047	All enemies. A raging blast of air.
+048	Warps the party to a town.
+049	Escapes from battle.
+04A	One enemy. A great explosion of air.
+04B	Escapes from a dungeon.
+04C	All enemies. A cataclysmic blast of air.
+04D	One enemy. An immense explosion of air.
+04E	Fire 3. For use in battle.
+04F	Blast? For use in battle.
+050	Digs a hole to escape from battle.
+051	For use in battle.
+052	Performs a fusion.
+055	Performs a fusion.

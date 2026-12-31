@@ -1,0 +1,51 @@
+299	You want to open the Great Vault in the {c}{place:0B}{c}?{p}Ahh, that's beyond the likes of you.{p}Dunk might be able to do it, but he's off testing his skills at the {c}{place:17}{c}.{p}If you're going to the {place:17} in the desert, I might just let you have the {c}{item:5E}{c}.{p}It'll keep you from shriveling up out there in the heat.{p}But it'll cost you a {c}{item:5D}{c}.
+29A	There's a {item:46} hidden in the {place:17}.{p}It's got the ultimate thieving techniques written in it.{p}I'd love to go for it myself, but that desert is just so hot...
+29B	Ah, {name:05}! So you've got the {item:46}! Well done!
+29C	There's nothing more I can teach you. You're ready to step into my shoes any time.
+29D	Take good care of {name:05} for me.
+29E	Hey! Hands off!
+29F	Ahh, that's it! That's the one!{p}Here, I'll trade you this {c}{item:5E}{c} for it.{p}No complaints, I take it?{p}{who} handed over the {item:5D} and got the {item:5E}!{sound:17}{p}The {place:17} is chock-full of traps.{p}Watch your step.
+2A0	This is {c}{place:0D}{c}. We're a desert town.
+2A1	We've got sand on all sides here.{p}There ain't a thing worth having, so even the Black Dragons leave us be.
+2A2	The palm trees here don't bear any fruit.{p}Ahh, what I wouldn't give for a Wada Coconut.
+2A3	You heard about this? There's a town that goes wandering round the desert.
+2A4	I've tried to get into that wandering town over and over again. Never could manage it.
+2A5	There's quicksand swirling all round the {c}{place:17}{c}.{p}But blow the {c}{item:5F}{c}, and down comes a bridge.{p}The village chief's the one who's got the flute.
+2A6	There's a master thief laid to rest in the {place:17}.{p}Story goes he stole a mighty rare weapon and hid it away.
+2A7	You came all this way to a place this hot? Reckon you'd like to rest a spell?\nYes|No{num:2B}
+2A8	Hurry up and get rid of that sandworm, would you? It's turning up every night now.
+2A9	That so? Well, maybe next time, then. So long!
+2AA	Hear you came in across the desert. Didn't run into a giant sandworm, did you?{p}Every new moon, that thing comes to our village.{p}Reckon you could get rid of it for us?{p}I'll give you something that'll get you into the {place:17}.{p}How about it?\nYes|No{num:2C}
+2AB	It's always our goats it comes to eat.
+2AC	You're in luck. There's a new moon tonight. You'd best rest up at my place till dark.
+2AD	There's a new moon tomorrow. You'd best rest up at my place till tomorrow night.
+2AE	We're counting on you, then. No foolhardy stuff, now.
+2AF	Yeah, I figured as much. Well, that's all right. You come on back if you feel up to it.
+2B0	You did it! You sure enough did it! The {c}{item:5F}{c} is yours, just like I promised.{p}The {c}{item:5F}{c} is in that treasure chest over there.
+2B1	The {c}{item:5F}{c} is in that treasure chest over there.
+2B2	I'm looking to buy {num:01} for {num:02} zenny. Well?\nDeal|No deal{num:51}
+2B3	You're not going to have your way here! Just lie down and die!
+2B4	Hey, time to change the guard!{p}Huh?! Who are you people?!
+2B5	Wh-What?! Who are you? Where did you come from?!
+2B6	This is as far as you go!
+2B7	Nobody gets this far on luck alone. You're pretty good...{p}But you can't beat me.{p}First I'll make a bloody mess of you, and then I'll blow that town to bits.
+2B8	Ngh... You got me...{p}But don't think it ends here...{p}Little brother, it's up to you... Make them pay for this...{p}Guh...
+2B9	You cannot take on the trial in that condition. Go, and come back when you are ready.
+2BA	We've decided to join forces and protect this town ourselves.
+2BB	Zogon, the Black Dragon Emperor, has the terrible power of the dragon.{p}I think he's been using it for all the wrong reasons...{p}Power ought to be used to protect the ones you love. Isn't that so?
+2BC	Well, let's be off! And look at that, there's four of you. Just the crew I need.
+2BD	{name:05}:\nHey, wait a minute! Four? You're not counting me, are you?
+2BE	Of course I am! There's no way I could work a ship all by myself!
+2BF	{name:05}:\nYou've gotta be kidding me...{p}Oh, well. I guess everything's good training...
+2C0	Heeey! Wait for meee!
+2C1	Manillo:\nPant, pant... S-Sorry about this, but could I hitch a ride on your ship, too?{p}Just till we're near the {c}trade city{c}, that's all. Come on, be a pal!
+2C2	{name:02}:\nHitch a ride? Hmm, I don't know...
+2C3	Why not? What's one more?
+2C4	I don't particularly mind, either...
+2C5	Manillo:\nThanks a bunch! Then I'll lend a hand, too!
+2C6	Captain:\nAll right! Crew, to your posts!
+2C7	Captain:\nWeigh anchor! We're setting sail!
+2C8	Ahead lies a desert swept by scorching winds.{p}{who} and the others gave up on crossing it.
+2C9	{who} and the others opened the {c}{item:5E}{c}.{p}A cool breeze drove away the heat.
+2CA	Black Dragon Soldier:\nHalt, or we'll sink you!
+2CB	Manillo:\nOh, no, no, no! I should never have gotten on this ship!{p}Walking home's a pain, but I should've done it anyway!

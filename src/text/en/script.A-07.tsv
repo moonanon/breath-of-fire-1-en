@@ -1,0 +1,35 @@
+12C	Need something from the blacksmith?{p}The {c}{item:3A}{c} is my specialty. But the Forest Folk don't cut down trees, so I've hardly made any lately.{p}Bring me some {item:54}, though, and I'll make you a {c}{item:3A}{c}.{p}How about it?\nYes|No{num:13}
+12D	Right you are!{p}I'll have it done before you can say {c}saw{c}, so watch.{p}S{p}.{p}.{p}.{p}.{p}.{p}.{p}aw!{p}There, all done!{p}{who} got the {item:3A}!{sound:17}
+12E	Bring me some {item:54}.{p}You can dig up plenty of {item:54} in Aura Cave, over near {place:03}.
+12F	Well, suit yourself. If you ever feel like cutting down a tree, come by any time.
+130	My {item:3A} is good and sharp. I don't care how big the tree is, one go and down she comes!
+131	If you want to know more about the Giant, you'd best ask our chief.{p}That's what I'd like to say, but the chief's been acting strange lately...
+132	That's funny...{p}I spotted the chief near the {c}Forest of Sorrow{c}. But he's been right here in the village the whole time...
+133	Have you seen the Giant, up north?{p}Isn't it a whopper!
+134	I'm engaged to someone in the next village.{p}But until all this trouble dies down, we can't even see each other.
+135	How to move the Giant? How would I know?{p}Who needs the Giant?{p}If that lot in {place:08} would just hand over the {item:3C}, we'd be done with it.{p}Why must we be dragged into this?!
+136	This is {c}{place:09}{c}. Up north, there's a valley they call the Giants' Graveyard.
+137	So the Black Dragon Clan had someone pose as our chief, to get us and the next village fighting each other.{p}Scary! Oh, that's very, very scary!
+138	Ohhh, my aching head...{p}Drinking spirits instead of water really doesn't work, does it? Hic!
+139	Still, you know... Cutting down trees without a thought for what comes after, that's nothing to be proud of.
+13A	Disguised as our chief, of all things! The Black Dragon Clan sure thinks up some cheap tricks.
+13B	The {place:0A} is close to {place:04}.{p}Ask the chief of {place:04}, and you'll find it in no time.
+13C	Ah, {name:00}!{p}If you could only get the {c}Giant{c} in the north to move, it might be able to clear away the boulder...{p}There's an old saying about how to move the Giant:{p}{c}The Giant's life sleeps on the {place:0A}.{c}{p}That's all we have to go on. But please, {name:00}! Do whatever you can!
+13D	Thanks to you all, we can have our wedding at last.{p}We're so grateful.
+13E	You saved our village. Thank you.{p}And now that things are peaceful again, it's time to start getting ready for Terry and Amelia's wedding.
+13F	The medicine that wizard scattered... It's turned the village folks into zombies.{p}Human beings, turned into monsters... It's a horrible thing.{p}Please, you've got to do something! If you do, I'll tell you all about the {c}{place:0A}{c}.
+140	Hm? What about the {place:0A}?{p}Come to think of it, the chief was saying something. About a {c}goddess{c}, or some such...
+141	We've got a terrible mess here!{p}That wizard's medicine rotted the land, and the folks who came back to life have all turned into zombies!
+142	I've heard tell of something called the {c}Water of Peace{c}. It makes anything clean.{p}If we had that, maybe we could clean up this rotten land.{p}But to do the whole village, we'd need an awful lot of water.
+143	Way back when, Granny and Grandpa ran a shop together.{p}They sold all kinds of strange things. Like a {c}jar{c} that holds a whole heap of water...
+144	When night comes, Granny goes off someplace.{p}It's not safe out there, with zombies everywhere...
+145	I'm sooo sleepy...
+146	In a shrine southwest of here, there's an awful pretty spring.{p}You take a drink of that water, and you feel good and fresh all over.
+147	The zombies went and ate up all the animals we kept in the village!{p}And we'll be next...
+148	It's a wonder you folks made it all the way here, with zombies all over the place.
+149	What're you folks up to? It's dangerous, wandering around at this time of night!
+14A	What? You want to borrow the {c}jar{c}?!{p}You're going to cleanse the land, and send the zombies back to the earth?{p}No! You can't do that!{p}I'd never get to see my husband again!
+14B	Granny:\nOh, you...{p}I'll be lonesome without you. But if that's what you want, then...
+14C	The {item:39} is down in this hole.{p}...Take it with you. That's what you want for fetching the Water of Peace.
+14D	Folks who came back to life on the wizard's medicine have all turned into zombies.{p}It'll be my turn before long...
+14E	{who} sprinkled the water over every inch of the ground.

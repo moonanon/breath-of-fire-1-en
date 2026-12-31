@@ -1,0 +1,35 @@
+6BB	{name:02}:\nYou'll never know unless you try!{p}Let's go and see her one more time.{p}Elan, do you have a keepsake of some kind? I'll take it with me when I talk to her.
+6BC	Elan:\nYou're right... Let's try once more.{p}Please, take a {c}{item:74}{c} with you. She loved them.{p}Our old home stood on the southern coast. Look around what's left of it...{p}You should find the {c}Holiday Tree{c} where we always used to play. It's full of memories.
+6BD	{name:07}:\n{name:00}, she's in the castle to the south, isn't she?{p}We'll pick that fruit and pay her a visit!
+6BE	This is {c}{place:12}{c}. That's the {place:19} you see to the east.
+6BF	Time stopped?{p}Are you still half asleep?
+6C0	Yippee{x13}
+6C1	Hee hee hee hee!
+6C2	Say, where'd Elan get to?
+6C3	The lake around the Imperial Capital runs red. It's cursed, it is.{p}Good fishing off the bridge, though!
+6C4	If I do say so myself, I'm a famous doctor.
+6C5	It may not be my place to say so, but the doctor is very famous.
+6C6	You there, talking to me! Something ailing you?{p}What? Memory loss? Why, nothing could be simpler!{p}For memory loss it's always been {c}{item:79}{c}, and it always will be!{p}{item:79} is made with {item:75}, {item:77}, {item:76} and {item:78}.{p}Get me the ingredients, and I'll whip it up in no time!
+6C7	{item:79} is made with {item:75}, {item:77}, {item:76} and {item:78}.{p}Get me the ingredients, and I'll whip it up in no time!
+6C8	{c}{item:75}{c}: caught in the red lake around the Imperial Capital.{p}{c}{item:77}{c}: a tropical fruit.{p}{c}{item:76}{c}: the root of a tree that grows in the wastes.{p}{c}{item:78}{c}: the antler of a white deer.
+6C9	Hm? Why, you've got all the ingredients!{p}All right! Let's get mixing!{p}Oryza, oryza, oryza, {item:79}! {item:79}{x13} {item:79}{x13}{p}Wait there a bit while I finish. {item:79}{x13}
+6CA	There, all done!{p}{who} got the {item:79}!{sound:17}{p}As long as I'm around, you can lose your memory without a care!{p}You're in the best of hands, so go ahead and forget everything, as often as you please!{p}Wahahaha! {item:79}!
+6CB	As long as I'm around, you can lose your memory without a care!{p}You're in the best of hands, so go ahead and forget everything, as often as you please!{p}Wahahaha! {item:79}!
+6CC	The truth is, the doctor is famous because {item:79} is the only thing he can make. {item:79}!
+6CD	Carla:\nTch! It didn't work! And now I've brought all of you along with me!{p}But my own magic built this castle. You'll never get inside!
+6CE	Carla shut her heart tight, and the castle doors sealed themselves.
+6CF	{name:02}:\nThose doors aren't going to open. Let's go back to the village for now.
+6D0	Is this a {item:74}? What a sweet smell... It takes me back...{p}Warmth fills Carla's heart. The doors might open now.
+6D1	Carla:\nSo it's you...{p}You've come to finish me off. Fine. Do it...{p}I'm tired of it all.
+6D2	{name:01} held out the {item:74}.{p}Carla:\nWhat's this supposed to mean?{p}{name:01}:\nYou don't have to play dumb. I think you already know.{p}{name:02}:\nThat's right! After all, you opened the doors for us!
+6D3	Carla:\nI hurt Elan. I can never face him again.{p}You can have the {item:6A} back. It's in that treasure chest...
+6D4	{name:07}:\nMy, my. What a stubborn woman.{p}{name:01}:\nLet's take the key and go back for now.{p}We'll just have to find a way to bring Elan here.
+6D5	General Goda:\nCarla! Traitor! Goda not forgive!
+6D6	General Goda:\nNot funny, Carla! We serve Empire!{p}You lot not get key! Uoh! Uoh!
+6D7	Carla:\nGet out of here, all of you! This is my problem!{p}Goodbye, Elan...{p}What are you dawdling for? Go! And don't forget to set the village's time right!
+6D8	{name:02}:\nCarla!{p}Goda:\nRaaagh! Dirty traitor! Uoooh!
+6D9	Elan:\nCarla!{p}{name:01}:\nElan! What are you doing here?!{p}Elan:\nLet go of me! Carla's calling me!{p}{name:01}:\nElan! Don't go!
+6DA	Carla's presence grows faint. The castle is fading away...
+6DB	{name:02}:\nNo... Carla... Elan...
+6DC	{name:01}:\nIt's this war... The whole world's gone mad!{p}Why do two people in love have to go through this?!
+6DD	{name:07}:\n...{p}Let's go, everyone.{p}It was Carla's last wish. We're getting the village its time back...{p}To the {place:19}!

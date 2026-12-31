@@ -1,0 +1,50 @@
+5BF	{name:05}:\n...Go where?{p}{name:02}:\nOh, you dummy!{p}We're going to go and help the people who got hurt in the fighting!{p}{name:05}:\nOh! Yeah, right!
+5C0	Everyone:\nHa ha ha ha ha ha...
+5C1	Soldier:\nCome, {name:02}, the King is waiting for you.{p}And the rest of you, please, come with us to the castle...
+5C3	Goddess Myria:\nGrrraaaaagh! You insolent wretches!{p}Curse yooou! You have MARRED MY FACE!{p}I shall never forgive this!{p}I shall wipe you out, down to the last speck of duuust!
+5C4	Myria:\nHissssss!
+5C5	Myria:\nTh-The shaaame of it!{p}By humans... By mere humans...{p}But do not forget this!{p}I shall return, again and again! For as long as there is greed in human hearts!{p}GRAAAAAGH!!!
+5C6	{name:02}:\nNo, not yet. I'm not going home until the job's done, and done properly.{p}Give Father a message for me.{p}Tell him {name:02} will come home when she's somebody he can be proud of.{p}Come on, everyone, let's go!
+5C7	Sela:\n...You've seen it through, {name:00}. All of you have.{p}What those who came before could not do, you have done.{p}You have defeated Myria, the goddess of ruin, at last...{p}The world has been saved, and yours were the hands that saved it. The hands of heroes...{p}A new legend begins here!{p}I'm so glad that I could watch over you all.{p}I have no regrets.
+5C8	Sela:\n...You've seen it through, {name:00}. All of you have.{p}What those who came before could not do, you have done.{p}You have defeated Myria, the goddess of ruin, at last...{p}The world has been saved, and yours were the hands that saved it. The hands of heroes...{p}A new legend begins here!{p}I'm so glad that I could watch over you all.{p}I have no regrets.
+5C9	{name:00}:\n...{p}Sela:\nGoodbye, {name:00}...{p}You're my pride and joy.{p}Goodbye, {name:00}...{p}Dragon Warrior...
+5CA	Dragon God:\nWell done, {name:00}, Dragon Warrior. Well done, heroes, all of you.{p}You have saved the world!{p}I shall keep this new legend safe within my heart!
+5CB	Dragon God:\nWell done, {name:00}, Dragon Warrior. Well done, heroes, all of you.{p}You have saved the world!{p}I shall keep this new legend safe within my heart!
+5CC	Dragon God:\nAh, but it is not over yet.{p}There is still important work left for you to do...{p}The lands that were laid waste must be built up again. That is your work...
+5CD	{name:05}:\nAww, there's still MORE work? What a pain!
+5CE	{name:01}:\nSeeing things through properly, right to the very end...{p}That is what makes a true hero.
+5CF	{name:02}:\nThis time, it's the things WE do that are going to be a legend!{p}So we'd better do them right, or it'll be embarrassing.{p}Just a little more, everyone! Let's give it our best!
+5D0	{name:04}:\nThat's right, that's right! And there's still that debt you owe me!{p}Work hard, and pay me back!
+5D1	{name:05}:\nTch! He's still going on about that.{p}Do we really want a cheapskate like this in our legend?
+5D2	{name:07}:\nWell, then! Chins up, everybody, and let's get this show on the road!
+5D3	{name:07}:\nWell, then! Chins up, everybody, and let's get this show on the road!
+5D4	{name:07}:\nWell, then! Chins up, everybody, and let's get this show on the road!
+5D5	{name:07}:\nWell, then! Chins up, everybody, and let's get this show on the road!
+5D6	{name:07}:\nWell, then! Chins up, everybody, and let's get this show on the road!
+5D7	Princess:\nWhat is the meaning of this commotion?!
+5D8	Nanny:\nPrincess, that is quite enough!{p}People grow old, and then they die. That's how things are meant to be!
+5D9	Princess:\nNo! I don't want to get all wrinkly like you, Nanny!
+5DA	Nanny:\n...Very well. I see how it is.{p}{who}! Smash that door down and take the key!
+5DB	Princess:\nHave you gone mad, Nanny?!{p}Oooh! Guards! Get them, all of you!
+5DC	Soldier:\nB-But...
+5DD	{name:07}:\nIf it's smashing you want, leave it to me!
+5DE	{name:02}:\nEeek! {name:07}, don't!
+5DF	{name:07}:\nGah! Hah! Hah!{p}Hiiii-YAAAH!
+5E0	{name:07}:\nThere! Now's your chance! Grab the key!
+5E1	Princess:\nDon't let them have that keeey!{p}Chaaarge!
+5E2	{name:02}:\nOhhh, this is a total disaster!
+5E3	General Carla:\nHeh heh heh heh.{p}While you were all busy making fools of yourselves, I helped myself to the key.
+5E4	{name:05}:\nOh, crud!
+5E5	Princess:\nAh, thank goodness!{p}Now that you have the key, give me my eternal youth!
+5E6	General Carla:\nHmph. I don't know what you're talking about.
+5E7	Princess:\nNo! That is NOT what you promised me!{p}My beauty... What about my BEAUTY?!
+5E8	{name:07}:\nBeauty, beauty! Will you give it a rest?{p}Always going on about your looks... It isn't pretty, you know.
+5E9	Princess:\nI don't expect it matters anymore, to a woman of {c}a certain age{c} like you!
+5EA	{name:07}:\nWhat did you SAY?!!
+5EB	General Carla:\nH-Hey, you people...{p}Your key's being stolen here. Couldn't you act a little more upset about it?
+5EC	{name:05}:\nHey, yeah! Get it back already!
+5ED	{name:07}:\nOh, who cares about that?!{p}What's with this brat? She gets on my nerves!{p}She's even {c}worse{c} than {name:02}, I swear!
+5EE	{name:02}:\nHey! What are you dragging ME into it for?!{p}I'm not THAT {c}dumb{c}!
+5EF	Princess:\nHow dare you!{p}A lowborn thing like you, talking to ME that way!!!
+5F0	General Carla:\nLook, you people... Is anyone listening to me?{p}... ... ... ...{p}I can't keep up with this.{p}If you'll excuse me, I'm leaving.
+5F1	{name:05}:\nUh-oh. Hey, guys, she's gone.

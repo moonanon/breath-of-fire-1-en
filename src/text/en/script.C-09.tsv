@@ -1,0 +1,39 @@
+56A	{name:03}:\nIf anybody's got even a sliver of a chance, it's us.
+56B	{name:06}:\nIt has to be us!
+56C	{name:04}:\nThen let's go! {name:02}'s waiting for us outside!{p}The {place:1B} ought to be somewhere round the {place:11} about now.{p}By bird, we'll be there in a jiffy!
+56D	{name:02}:\nCome on, everyone, let's go!{p}We can't let Judas have his way!
+56E	This is {c}{place:13}{c}, the land of the Earth-Eaters.
+56F	This is {c}{place:13}{c}, the land of the Earth-Eaters.
+570	This is {c}{place:13}{c}, the land of the Earth-Eaters.
+571	Hey! It's you guys! We meet again! Do you remember me? You know, from the {place:11}!{p}That's right, it's me! Long time no see! Man, you guys actually went and beat Zogon!{p}You're so good! You're so cool! You're so amazing!{p}But now there's another bad guy, isn't there? Yeah! The new Emperor, {c}Judas{c}! He's bad, that one!{p}He's really, really bad!!! I can tell these things!{p}But I bet you guys'll {c}beat him up{c} too, won't you? I can tell that, too, and by the way, you guys sure don't talk much{p}'cause next to you anybody'd think I was some kind of chatterbox!
+572	That kid never, ever stops talking. Just listening to him gives me a headache.
+573	The {place:1B} is covered in really hard walls. You won't break through them easily.{p}Even the Master Digger could barely put a scratch in them.
+574	Long ago, in the course of a journey, I lost the treasure of our clan.{p}By now it must be lying at the bottom of some sea...{p}I do not suppose it will ever be found again...
+575	If it's digging you want, leave it to the Master. He lives at the back here.{p}He's got no sense of direction, but when it comes to digging, there's nobody like him under the sun.
+576	Our country's underground, so we're safe from all sorts of disasters...{p}But against a horrible weapon like the {place:1B}, we might not last a moment...
+577	The {place:1B}, you say...{p}If a thing that terrible fell into the wrong hands, it would be the ruin of the whole world!
+578	{name:06}! We've got to do something about Judas, before he turns the world upside down!
+579	If it's to help you save the world, I'll do anything you need!
+57A	I just know you can protect the world.{p}Good luck, {name:06}!
+57B	There is NOTHING that I can't dig through!
+57C	Come again?{p}You want to put a hole in the {c}{place:1B}{c}, you say?{p}Now that's a tough one...{p}I could only just scratch the thing myself. You folks haven't got a prayer.{p}If I had our clan's treasure, the {c}{item:69}{c}, to go with my {c}skills{c}...{p}Then we might get somewhere...
+57D	Why, that's the {item:69}! Well, I'll be! You found it...
+57E	I'd like to teach you folks how to use this thing, but {who} here would never get the hang of it...{p}It's an Earth-Eater's tool, after all.
+57F	All right, {name:06}! I'm going to teach you how to use it!{p}Watch closely, now. It goes like THIS!
+580	Master Digger:\nWell? Did you get that? Go on, give it a try.{p}{name:06}:\nL-Like this?
+581	Master Digger:\nHmm. Well, I guess that'll do...{p}{name:06} learned to use the {item:69}!{p}Now, mark my words. The {item:69}'s gotten mighty old...{p}There's no saying it'll hold up more than once! So you get one go with it, and that's all!
+582	{name:06}'s got the makings of a fine digger...{p}I wonder if he'd care to be my apprentice.
+583	I collect all kinds of weapons.{p}Weapons are the only friends I've got. It's a lonely life...{p}If you come across somebody who shares my taste, would you introduce us?
+584	{who} handed over the {item:65}.{p}Well, I never! There's somebody else with the same hobby as me! Oh, that does make me happy!{p}...{p}I know! Maybe this person can tell me what that thing of mine is!{p}Listen, there's something I'd like to have looked at. Won't you take it along for me?
+585	I put it in that treasure chest over there...{p}I can't for the life of me tell what it is.
+586	Now that's some {item:66}, isn't it?{p}Go and find out what it is for me.
+587	Ohh! How did it go? Did you find out what it was?{p}{who} handed over the letter.{p}...What? It's not a weapon at all? {c}An item of the Earth-Eaters{c}, it says. How dull.{p}If it's not a weapon, I've no use for a thing like that. Never mind it...{p}Won't you deliver one more letter for me? Think of it as making an old woman happy... Hmm?{p}{who} was saddled with a letter.
+588	It's the one wish of this old woman's life! Please, deliver that letter!{p}And... One more wish!{p}Please don't read it!
+589	Come and carry a letter for me again, every now and then.
+58A	Oho! Somebody with the same hobby as me, you say? Now that's delightful!{p}...{p}I know! Would you deliver the {c}{item:65}{c} of my collection to this person?{p}Anyone like that is sure to see how marvelous it is!{p}Come along, it's this way!
+58B	Oho! Somebody with the same hobby as me, you say? Now that's delightful!{p}...{p}I know! Would you deliver the {c}{item:65}{c} of my collection to this person?{p}Anyone like that is sure to see how marvelous it is!{p}Come along, it's this way!
+58C	It ought to be in one of those boxes around there.
+58D	If you folks want to look at the {item:65}, too, go right ahead.
+58E	Oh? What's that you've brought me?{p}{who} handed over the {c}{item:66}{c}.{p}Hmm, now that's a curious one. And you want to know what it is, do you?{p}All right, wait there a bit...
+58F	I've looked into it, and it doesn't seem to be a weapon.{p}I'd like to study it a little longer, so I'll hang on to it for now.{p}Here. I've written down the gist of it.{p}{who} took the letter.
+590	By the time you come again, I'll have looked into it properly.

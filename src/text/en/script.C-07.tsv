@@ -1,0 +1,43 @@
+51B	If you go to the craftsmen's town, somebody there might be able to mend that part.
+51C	If my husband's hobby has been of even a little use to you all, then I'm glad...
+51D	The old man's been in bed ever since then.{p}He must be dead tired, wouldn't you say?
+51E	Well now, have you come to see my husband about something?{p}I see...{p}Then I suppose I'd better wake him up!
+51F	Elder:\nFwaaah...{p}Mumble, mumble, mumble...
+520	Old Woman:\nHe may still be half asleep, but go on, tell him whatever you need.
+521	Yaaawn... Why, if it isn't {name:00}...{p}What can I do for you today?{p}Oho? What's that you've got?{p}Here, let me have a look at it...{p}{who} handed over the {item:61}.
+522	It looks like a piece of some machine or other.{p}...Hmm. It's broken, all right. You won't get any use out of it like this.{p}Very well, I'll see if I can't mend it somehow.{p}You have a rest in the meantime...
+523	There, it's mended! Have a look for yourself!{p}{who} got the {c}{item:62}{c}!{sound:17}{p}If anything else comes up, you come and see me any time.
+524	If anything else comes up, you come and see me any time.
+525	What's the matter? Surprised to find me here?{p}I thought I would let you people take down Zogon for me, you see.{p}What am I plotting, you ask?{p}Heh heh heh heh... I'm sure you can guess.{p}Let me tell you something useful.{p}Have you heard of the {c}{item:63}{c}?{p}It's a legendary weapon, said to fell dragons. You'll find it in the Land of Music.
+526	Let me tell you something useful.{p}Have you heard of the {c}{item:63}{c}?{p}It's a legendary weapon, said to fell dragons. You'll find it in the Land of Music.
+527	You've got your hands full, I see...{p}Please lighten your load a little, and then come back.
+528	You've got your hands full, I see...{p}Please lighten your load a little, and then come back.
+529	Huh? A legendary weapon? Hmmm... I don't know about that, peep!{p}But if it's the legendary song of the dragon you want, I do know that, peeeep.
+52A	Huh? A legendary weapon? Hmmm... I don't know about that, peep!{p}But if it's the legendary song of the dragon you want, I do know that, peeeep.
+52B	Huh? A legendary weapon? Hmmm... I don't know about that, peep!{p}But if it's the legendary song of the dragon you want, I do know that, peeeep.
+52C	Huh? A legendary weapon? Hmmm... I don't know about that, peep!{p}But if it's the legendary song of the dragon you want, I do know that, peeeep.
+52D	{name:00}'s soul was shaken to its depths.
+52E	This song is called the {item:63}. It's a very, very precious song, peep.{p}If you like it, I'll put it in a bottle for you, peeeep!
+52F	{who} got a bottle of the {item:63}!{sound:17}
+530	The party can't carry any more. {who} decided not to take it...
+531	Zogon:\nSo you've made it this far...{p}That there is someone as strong as you...{p}As one of the Dragon Clan myself, it makes me proud.
+532	Zogon:\nSo you've made it this far...{p}That there is someone as strong as you...{p}As one of the Dragon Clan myself, it makes me proud.
+533	Zogon:\nOnly the strong have any worth...{p}Don't you agree, {name:00}?{p}Someone has to unify this world.{p}Unless all its people are brought together as one, they will never advance any further than this...{p}And only the strong can bring the world together!{p}Someone like me...
+534	Zogon:\n{name:00}... I will be king of the world.{p}And nobody is going to stand in my way!!
+535	Zogon:\nHeh heh heh heh... So you beat me.{p}You really are something...{p}What do you say, {name:00}...{p}Won't you build a new age of dragons, in my place?{p}...A glorious age...{p}For the Dragon Clan... For us...
+536	{name:00}... Wake up...
+537	Sela:\nOh, thank goodness... {name:00}...
+538	{name:02}:\nYou're {name:00}'s sister?{p}We've heard all about you...{p}How you stood up to the Black Dragon Clan all by yourself, to save your village...
+539	{name:04}:\nYou can rest easy, miss! I took care of Zogon for you!{p}Sela:\nThank you, everyone...{p}You've lent {name:00} your strength, haven't you?
+53A	Sela:\n...You've grown strong, {name:00}. Now you truly are the Dragon Warrior.{p}I believed in you... I knew that someday you would bring down the Emperor...{p}That you would save the world from peril... And come back to me, safe and sound.{p}I never stopped believing it...{p}Oh, {name:00}!
+53B	{name:05}:\nDon't cry, {name:03}, old buddy!{p}{name:03}:\n...Sniff. I just can't take it, okay? These tearful reunions...{p}I'm happy for you, {name:00}...{p}Your sister's all right... Sniff.
+53C	Sela:\n...{name:00}. Everyone.{p}The world has been saved!{p}Zogon's vile ambitions have been crushed by heroes, just as the legend foretold!
+53D	Sela:\n...{name:00}. Everyone.{p}The world has been saved!{p}Zogon's vile ambitions have been crushed by heroes, just as the legend foretold!
+53E	Sela:\nNow that Zogon is gone, only the {c}Goddess Keys{c} remain.{p}I'm going to try to seal them away...{p}{name:00}, would you give me the rest of the keys?{p}{name:00} handed the {c}Goddess Keys{c} to his sister.
+53F	Sela:\n...Heh heh heh heh.{p}That was almost too easy...
+540	Everyone:\nWh-What?!
+541	Sela:\nLord Judas, I have the Goddess Keys.{p}Judas:\nMm... Good work.
+542	Judas:\nAnd good work to you people, too...{p}You not only brought down Zogon, you even gathered up the Goddess Keys for me.{p}I'm much obliged to you! Haaa ha ha ha!{p}Worried about your sister, {name:00}?{p}She's a prisoner of my spell now! And what a good little worker she is!
+543	Judas:\nWell then, we'll be on our way.{p}To the {place:0A}, to break the goddess's seal...{p}As for you, you can take your time and rot, down here at the bottom of the earth, with no way out!{p}Haaa ha ha ha!
+544	It's a fearfully sturdy lock. It would take more than ordinary skill to open it.
+545	{name:06}:\nIt's too hard here. I'm not strong enough to dig through it... I'm sorry.

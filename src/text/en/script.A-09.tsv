@@ -1,0 +1,54 @@
+17A	B-Blast it! Why won't it move?! Y-You useless great lump!{p}Guh... Guh... Gwaaah!
+17B	Ngaaah!
+17C	Grandpa:\nGranny, dear...{p}I died once already.{p}It'll be lonesome, never seeing you again, but it's about time I went back to the earth.{p}...If these young folks fetch the {c}Water of Peace{c}, the village'll be saved...
+17D	Don't you fret about me...{p}I got to be with Grandpa a little while longer. I'm glad I had that much...
+17E	{name:02}:\nWhat are you going to do?!
+180	The {c}Water of Peace{c} is in a shrine to the southwest, with a lake all around it.{p}If you've got one of the Forest Folk with you, you'll make it there somehow.{p}For the water, you can use the jar that's down under the grave...
+181	{name:02}:\nOh! Oh! It's starting to move!
+182	{name:00}:\n...
+183	Oink.
+184	Baaa.
+185	Quack.
+186	Waaah! A snake, a snake! It's gonna eat us!
+187	You lot like snakes or something?
+188	Snaky, snaky, slimy, slimy! Eeeek!
+189	Hurry up and get lost! Can't you see you're scaring everybody?!
+18A	{name:07}:\nWho are you calling a snake?!{p}How dare you make fun of the great {name:07}, sorceress of stunning beauty!
+18B	{name:05}:\nAre these guys really scared?
+18C	What do you want, you wriggly, squiggly snake?! Go on, beat it!
+18D	I wanna eat a {c}{item:70}{c}!{p}A great big {c}{item:70}{c}! Gobble, gobble, gimme, gimme!
+18E	Oh! It's a {c}{item:70}{c}! Hand it over!{p}If you do... Lemme see. I'll give you some {c}juice{c}.{p}{who} handed over the {item:70} and got the {c}{item:71}{c}!{sound:17}
+18F	You lot like frogs?
+190	A gigantic tree is blocking the path.{p}{name:00} and the others can't get into the forest.
+191	The holy power of the Water of Peace cleansed the rotten land.
+192	Don't you worry about the key.
+193	I do hope the princess will settle down now.
+194	Wanna taste some of our {c}juice{c}?{p}It's real sweet, and it's good for you, too.
+195	Dang it! Some giant {c}fly{c} stole my lunch!{p}I'm so mad! Raaargh!
+196	It's not fair! Some giant {c}fly{c} ate up my lunch.{p}Now my belly's rumbling. Grrrumble...
+197	Bzzzzzz! Bzzzzzz!{p}I'm starving, but I hate cheese. Bzzz!{p}Guess I'll eat this bunch instead.
+198	Bz... Bzzzzzz...{p}N-No more being a p-picky eater... Bz... Zz...
+199	Got the {c}{item:70}{c}!{sound:17}
+19A	General:\nWhile you lot were busy making merry, we helped ourselves to the Giant!
+19B	General:\nGo, Giant! Destroy the village!
+19C	General:\nHa ha ha! What magnificent destructive power!{p}All right! Now destroy that other village, too!{p}...{p}What's the matter? Destroy it, I said!
+19D	Gilliam:\nWhat's this?{p}It's stopped moving.
+19E	Nina:\nHere's our chance!{p}Let's beat them while it's not moving, and take the Giant back!
+19F	What's the matter... Why doesn't it respond?!
+1B7	{who} used the {c}{item:2E}{c}.
+1B8	{who} used the {c}{item:3E}{c}.
+1B9	{who} used the {c}{item:43}{c} and the {c}{item:44}{c}.
+1BA	{who} used the {c}{item:6C}{c}.
+1BB	{who} used the {c}{item:6A}{c}.
+1BC	A seal of some kind has been broken.
+1CD	This is the Dragon Temple.{p}If you are of the Dragon Clan, you may enter.
+1CE	If you wish to break the seal, face the trial.
+1CF	You will not face the trial?{p}Come back whenever you feel ready.
+1D0	{who} and the others hurried to {place:04}.
+1D1	{who} and the others hurried to {place:04}.
+1D2	{who} and the others hurried to {place:04}.
+1D6	Well done. The power is yours.{p}See that you never put it to wrong use.
+1D7	You have done well to find this temple.{p}Now face my trial.{p}Overcome it, and your seal shall be broken.
+1D8	It seems you are not yet strong enough...
+1D9	Well done, hero...{p}Now the seal is broken!
+1DA	Go, and with that power, lead the world to peace!

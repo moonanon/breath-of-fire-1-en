@@ -1,0 +1,77 @@
+600	Restores HP.
+601	Fully restores the party's HP.
+602	Turns a zombie back to normal.
+603	Attack {num:01} Wt. {num:02} {num:03}
+604	Defense {num:01} Wt. {num:02} {num:03}
+605	That can't be used here.
+606	This item can't be used.
+607	Lifts curses.
+608	The poison is gone!
+609	An item with some link to the Goddess.
+60A	The key sank into the keyhole as if something had pulled it in.
+60B	Runes: Ultimate power is in a holy spring.
+60C	Learned {num:0E}!
+60D	There's no need to use that.
+60E	The rot healed in moments. No longer a zombie!
+60F	The evil spirit couldn't take any more and fled!
+610	Cures every ailment.
+611	This item can't be thrown away.
+612	Throw away the {num:01}?
+613	Restores AP.
+614	The pure water was refreshing to the very core.
+615	This item can't be equipped.
+616	There's no room for any more items. Make some space, then try equipping it again.
+617	There's no one to swap with.
+618	Welcome to the {num:01}! What can we do for you?
+619	Not enough zenny for this item.
+61A	The {num:01} will sell for {num:02} zenny. Is that all right?
+61B	This item can't be sold.
+61C	Welcome to our inn!{p}One night is {num:02} zenny. Will you be staying?\nYes|No{num:64}
+61D	I'm afraid you don't have enough zenny. We hope to see you again.
+61E	We hope to see you again.
+61F	Did you sleep well? We hope to see you again.
+620	It is done. I shall remember it well. Take care, and carry on with your journey.
+621	No more can be stored.
+622	The party can't carry any more.
+623	You have {num:02} zenny in storage. How much will you deposit?
+624	Not enough zenny.
+625	You have {num:02} zenny in storage. How much will you withdraw?
+626	You have {num:02} zenny in storage. Please choose an amount again.
+627	Yes, yes, come in! After a new name, are you?{p}I'll change it as many times as you like!\nYes|No{num:65}
+628	It had no effect.
+629	Got {num:01} EXP and {num:02} zenny!
+62A	The party was wiped out.
+62B	{num:04} reached level {num:05}!
+62C	HP +{num:37}
+62D	AP +{num:38}
+62E	Strength +{num:39}
+62F	Stamina +{num:3A}
+630	Agility +{num:3B}
+631	Wisdom +{num:3C}
+632	Luck +{num:3D}
+633	The monster dropped something...{p}Got the {num:0F}!
+634	Got the {num:01}!
+635	The party can't carry any more.
+636	There's no one to swap in.
+637	{who} looked inside the treasure chest.
+638	Lands a critical hit.
+639	Keeps monsters away on the road.
+63A	The {item:12} has worn off.
+63B	Restores the whole party's HP.
+63C	Raises an ally's Attack for a while.
+63D	Raises the wearer's Speed.
+63E	Turns night to day and day to night.
+63F	Reels in anything at all.
+640	Raises Wisdom.
+641	Raises Strength.
+642	It's solid gold.
+643	A mysterious item.
+644	There's no point in using that.
+645	Revives a fallen ally.
+646	Cures poison.
+647	Mystic power lets it hold endless water.
+648	{num:01}'s Wisdom went up by 1!
+649	{num:01}'s Strength went up by 1!
+64A	Raises Agility.
+64B	{num:01}'s Agility went up by 1!
+64C	Raises Luck.

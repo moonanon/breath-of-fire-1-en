@@ -1,0 +1,42 @@
+4F1	What am I to do... Oh, Princess... What a foolish, foolish thing...{p}And it's all because I brought her up wrong. Oh, the shame of it...
+4F2	Well now, travelers! Is there something I can do for you?{p}What's that? A thing that takes you inside people's dreams?{p}Would that be the {c}{item:6E}{c}?{p}Hmm... I wouldn't mind lending it to you, but we've got a bit of a mess on our hands just now.{p}Settle it for us, and the pillow's yours to borrow. What do you say?\nYes|No{num:48}
+4F3	You will? Then listen to this.{p}The fact is, our princess is in love with Zogon, of all people!{p}And now she means to hand him our country's treasure, the {c}{item:6A}{c}!{p}I've tried and tried to stop her, but she won't hear a word of it. Would you try and talk her round?{p}If you can bring the princess to her senses, I'll lend you the {c}{item:6E}{c}.
+4F4	If you can bring the princess to her senses, I'll lend you the {c}{item:6E}{c}.
+4F5	If this goes on, you'll be in trouble too, won't you?{p}Come now, do me this favor!\nYes|No{num:49}
+4F6	The princess says the goddess's power is going to keep her young forever...{p}Zogon's pulling the wool over her eyes, peeeep!
+4F7	To think she would lose her heart to Zogon, of all people...{p}Will my own feelings never reach her? Oh, Princess!
+4F8	Peep, peep! How could you!{p}The princess is in her bath! Have you no manners?!
+4F9	Peeeep! It's a man!
+4FA	The princess is in her bath just now.{p}Please come back tomorrow, peep.
+4FB	You are in the presence of the princess! Show some respect, peep.
+4FC	Young forever, hmm...{p}That really is every woman's dream, isn't it, peep.
+4FD	What is it? Have you some business with me?{p}What?! I am not to hand over the {item:6A}?!{p}No! Never! I won't have it!{p}I am going to live on and on, just me and my Lord Zogon, and I shall be beautiful forever!{p}Ah, my Lord Zogon...
+4FE	What?! I am not to hand over the {item:6A}?!{p}No! Never! I won't have it!{p}I am going to live on and on, just me and my Lord Zogon, and I shall be beautiful forever!{p}Ah, my Lord Zogon...
+4FF	So she wouldn't listen to you, either...{p}Then it's time for drastic measures!{p}Would you go and take a peek at the princess in her bath?{p}The way to open the treasury is written on her back, you see.{p}Her BACK, mind you! Don't you go looking at anything you've no call to look at!
+500	This is the {place:11}. It's no place for the likes of you!
+501	{who} held out the {c}{item:60}{c}.{p}Hmph. You're a shady-looking bunch...{p}Oh, all right. Go on through!
+502	Oh, I want to go home...
+503	The Black Dragons drove us out of our homeland...{p}And now they make us work here...
+504	The Emperor's castle is on top of a high tower, and there's a powerful barrier all around it.{p}It's heavily guarded, too...{p}I don't see how you could ever get in.
+505	Below here is a place where they're digging something up.{p}They're making the Earth-Eaters do the work.
+506	A long time ago, they say, a man came here from {place:0E} and climbed this tower.{p}These days the machinery's broken, though, so nobody can go up...{p}There's a part missing from the switch.{p}Take a look at it, and you'll see what I mean.
+507	What do you lot want?! Don't talk to me if you've got no business here!
+508	The Earth-Eaters have run away on us...{p}When this gets out, there's no telling how badly we'll catch it... Boo hoo hoo.
+509	They all banded together, dug themselves a hole and got clean away...{p}With them gone, who's going to dig up the {c}{place:1B}{c}? I ask you...
+50A	Judas said he was off to the {c}{place:0A}{c}, and he had some beautiful woman with him.{p}So he really was a traitor, that guy. I always thought there was something fishy about him.
+50B	The soldiers who were guarding us went rushing off somewhere in a panic, so everyone ran away...{p}Maybe it's about time I got going, too.
+50C	What the... This is that same old dig we started from...
+50D	This is where they were making us dig up the {c}{place:1B}{c}.{p}Then, at the back here, we hit a piece of the {place:1B} itself. That gave us such a scare, we ran for it.
+50E	I'm the Master Digger!{p}You folks went and beat the Emperor, and a good thing for me you did!{p}Now I don't have to lend a hand with that wicked work of theirs. Much obliged to you!
+50F	When it comes to digging, the Master can't be beat. His one little flaw is, he's got no sense of direction.
+510	We were on the very verge of digging up the {c}{place:1B}{c}.{p}That was a close call indeed.
+511	I heard the news.{p}You're the ones who defeated Zogon, aren't you?{p}Now we can go back to our own country. Thank you so much.
+512	Now that you've beaten Zogon, there aren't any guards around.{p}We messed up when we tried to dig our way out, but now it'll be a piece of cake!
+513	Thank you, {name:06}! You're our hero!
+514	There he is, our {name:06}! The hero who saved our clan!
+515	The machine was made with the arts of a distant age.{p}Some part or other seems to be missing.
+516	The part is broken. It won't fit into the machine.
+517	The part fit the machine perfectly.
+518	So you've managed to make it this far...{p}All that's left is to climb up to the Emperor's castle. But there's no way into that tower...{p}Search the tower wall...{p}You'll find a machine there, from an age long past.{p}As for how to work it, there's a man who climbed the tower long ago. He ought to know...
+519	Oh, yes, I've climbed the tower in the {place:11}, too...{p}A {c}part{c} from the machine?{p}Ah, now that you mention it, I took one home as a souvenir. I've got it right here, but...
+51A	But it's broken, you see...{p}{who} got the {c}{item:61}{c}!{sound:17}

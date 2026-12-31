@@ -1,0 +1,43 @@
+14F	Chief:\nI'm much obliged to you. The village is back the way it was.{p}You can get into the {place:0A} with this here stone tablet.{p}I want you to have it.
+150	I know something about that. There's a spirit living in the pillar on the {place:0A}.{p}It guards the {c}key{c}.
+151	The zombies won't be giving us any more trouble.{p}It's a little lonesome, though...
+152	Everybody in the village is going to look after Granny.
+153	You folks keep the {item:39}. It might come in handy for something.
+154	The Giant believed that you would lead this world to peace.{p}That must be why it gave itself up to open the way for you...
+155	No intruder leaves this place alive.{p}Not even little brats like you.
+156	Intruders!
+157	You're here to rescue the chief?{p}Ha ha ha! What a laugh. We were getting bored, so we'll play with you.
+158	You came to rescue me? Thank you!{p}Now that we've come this far, why don't we help ourselves to their weapons?
+159	We have no weapons in the village. We can't fight the way we are!
+15A	Then I'll show you the way. Right this way, please.
+15B	Here we are.{p}I'll just open up the hidden room. Please wait inside.
+15C	Falling for such a childish trap! What a pack of fools!{p}You shall be dinner for yours truly's pet.{p}Oh, {c}Spot{c}! Din-dins!
+15D	Ohhh! S-S-Spooot!{p}You! How could you do that to my {c}Spot{c}?!{p}Blast it! I'll keep you lot here as my pets instead of Spot!
+15E	Gilliam:\nOh no, you won't!
+15F	With you charging in from the front, we were able to slip in from behind and rescue the real chief.
+160	General:\nWh-Who are you?! I'll cut you down where you stand!
+161	This will do for today. Yours truly shall withdraw.{p}But don't you forget.{p}Until you get your river back, there'll be no peace for any of you!
+162	They had someone pose as me, so they could get their hands on the {item:3C}.{p}If you hadn't rescued me, by now I'd be... Thank you so much.{p}I'll go on ahead to the village and try to think of a way to get rid of that boulder.
+163	So you're on a journey to defeat Zogon...{p}Zogon is our enemy, too, and we hate him as much as anyone! Please, allow me to help you.{p}Gilliam joined the party!
+164	Don't be fooled! That man's a fake!
+165	Tsk. It seems yours truly had a little too much fun with this.{p}No matter. Yours truly shall take you on in person!
+166	Good work, good work.{p}As it happens, yours truly has had an eye on this Giant as well.{p}Now, hand over the key!
+167	There's a keyhole for starting up the Giant.
+168	The key fit the keyhole perfectly.
+169	{name:02}:\nAll right, Mr. Giant! Take us to the lake!
+16A	Hm?! That's the {c}{item:3C}{c}!{p}Perfect... We've been looking for that.{p}Come on, hand it over!{p}The Giant, the ring, everything! Our empire will have it all!
+16B	Ngh... Curse you!{p}I'll {c}blow myself up{c}! Long live Lord Zogon!
+16C	South of {place:09}, at the foot of the volcano, the Giant set {name:00} and the others down.{p}{name:02}:\nMr. Giant...
+16D	A quiet voice echoed in the hearts of all three...{p}...{p}{name:02}:\nMr. Giant said goodbye to us...{p}{name:01}:\nYes...{p}And asked us never to let the same mistake be made again...{p}{name:00}:\n...{p}{name:01}:\nCome, let us go!{p}The Giant filled in the river so that we could cross. On to the south!
+16E	The wedding's all ready!
+16F	{name:01}:\nWith this, we can smash that boulder and get the river back!
+170	{name:01}:\nWith this, we can smash that boulder and get the river back!
+171	{name:02}:\nGo on, Mr. Giant! Use that strength of yours and send that boulder flying!
+172	{name:01}:\nWe've done it, {name:00}!
+173	{name:02}:\nWe did it! Come on, everyone's waiting. Let's hurry back to the village!
+174	With weapons, we can stand up to them. Come, shall we go and get them?\nYes|No{num:14}
+175	{who} read out the spell written on the stone tablet!
+176	You who are of the dragon's blood...{p}I am the one who guards the {c}key{c}.{p}Face my trial.
+177	Well done, {name:00}. I entrust the key to you.{p}Examine this pillar, and the key shall be yours.
+178	This water is clear and pure, and cleanses all things.{p}One sip, and good health comes flooding back.
+179	The {item:39} drinks in the clear water, more and more of it...{p}{sound:17}Got the {c}Water of Peace{c}!

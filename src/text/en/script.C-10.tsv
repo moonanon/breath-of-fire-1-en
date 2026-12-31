@@ -1,0 +1,44 @@
+591	Ah, there you are! I've found out what it is!{p}It's an item of the Earth-Eaters, called the {c}{item:69}{c}... Hm?{p}{who} handed over the letter.{p}A letter? For me? Let's see, let's see...{p}...{p}...{p}Hoooh... Groovy...{p}Huh? Oh, the {item:69}? Go on, take it...{p}{who} got the {c}{item:69}{c}!{sound:17}
+592	Say, the lady who wrote this letter... Was she a beauty?{p}No, don't tell me. She must be. I just know she's a beauty!
+593	There is no entrance to the fortress in sight. The only way in is to dig a hole somewhere.
+594	There is no entrance to the fortress in sight. The only way in is to dig a hole somewhere.
+595	There's a crack here.
+596	{name:06}:\nIt's no good. My claws can't even scratch it.
+597	{name:06}:\nI think this claw could do it, but I don't know how to use it.
+598	You get in way of {c}new Emperor{c}, Lord Judas?{p}Can't do! No, no, no way!{p}Impossible, impossible, impossible... You not even go one step more!
+599	Hey, you! I tell you already. Impossible go farther.{p}I give good advice, and still you come. Plod, plod, plod, plod...{p}Hm? Me?{p}Me here... Look! Right in front of you!{p}Gah hah hah hah hah! Here I am!
+59A	The {num:00} fell from the heavens!{p}Got the {num:00}!
+59B	Traded the {num:00} for the {num:01}.
+59C	That thing is a tool for digging holes, it says.
+59D	I am an elderly lady of striking beauty.{p}The nights are lonely when one spends them all alone.{p}Do please be my friend.{p}So says the letter.
+5A0	General Goda:\nYou not know it was Goda, huh?{p}You go no farther! Goda fight you!
+5A1	General Goda:\n...Why? Goda... Goda lose?{p}Not true, not true, not true!{p}Can't be... You stronger than Goda?{p}That... That not possible...
+5A2	Judas:\nWell, well! So you made it all this way...{p}What adorable little creatures you are!{p}You know, I've taken a liking to you. What do you say to working under me?{p}I might even let you have a country of your own!{p}Become my servant, {name:00}!\nYes|Never{num:4A}
+5A3	Judas:\nHmph. What a dull bunch you are...{p}How very dull!
+5A4	Judas:\nKeh heh heh heh.{p}What a good boy you are, {name:00}...{p}Then behave yourself, and stand there and watch the world become mine.
+5A5	Judas:\nI thought I told you to behave...{p}When I tell you to behave, you don't move so much as a finger!{p}What's that look on your face? Got a complaint?\nYes|No, sir{num:4B}
+5A6	Judas:\n{name:00}, I'm bored...{p}All right! It's showtime!
+5A7	Judas:\nThat was quite entertaining...{p}Now go back to behaving yourself.
+5A8	Judas:\nHa... Ha ha ha ha...{p}Are you happy, {name:00}? Satisfied, now you've beaten me?{p}Don't flatter yourself! It wasn't the likes of YOU that brought me down!{p}From the moment I set the goddess free, my own ruin was...{p}It was already... decided...{p}Keh heh heh heh... {name:00}.{p}Go and meet her for yourself! The goddess of ruin, Lady Myria!
+5A9	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5AA	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5AB	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5AC	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5AD	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5AE	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5AF	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5B0	Who are you?{p}Oh, I know! You came to ask me for something, didn't you?\nYes|No{num:4C}
+5B1	Tee hee hee! I'll give you anything you want!{p}Yummy food? Lots of money? Or do you want to be king of the whole wide world?{p}But first things first. I'm going to make you all better!
+5B2	Whaaat? You didn't?{p}Then what DID you come here for?!{p}Did you... Did you come to pick on me?{p}You're going to cut me with that great big sword, aren't you!{p}N-Nooo! Stop it! Don't!
+5B3	Goddess Myria:\nThe scary people are being mean to me!{p}Waaah! Waaah...
+5B4	I'll do anything you say! So don't be mean to me anymore... Okay?\nYes|No{num:4D}
+5B5	How come you're being so mean? I didn't do anything bad...
+5B6	Really? You won't be mean anymore?{p}Then we're friends! Tee hee hee!
+5B7	Sela:\nDon't let her fool you, {name:00}! She's a goddess of ruin!
+5B8	Goddess Myria:\nNuh-uh! Myria isn't bad!{p}Sela:\nShe only looks this way to take the fight out of people!{p}Behind that innocent face is a heart that festers with evil!{p}Now, {name:00}! Be brave, and fight!
+5B9	Sela:\n{name:00}! Use {c}Infinity{c}!{p}Then she will have to show you the evil thing she really is!
+5BA	{name:02}:\n...It's over.
+5BB	{name:05}:\nWhew, it's finally over! I'm wiped out!
+5BC	{name:07}:\nI could've sworn she was tougher when I fought her in the old days... Oh, well.
+5BD	{name:03}:\nThat just goes to show how strong we were.{p}Isn't that so, {name:00}? Our Dragon Warrior!{p}{name:00}:\n...
+5BE	Sela:\nEveryone... And you, {name:00}...{p}You've done it... You've seen it through to the end.{p}The world was on the brink of ruin, and it was saved...{p}By the Dragon Warrior, and by seven brave souls!{p}Now go, all of you! Heroes of a new legend!
